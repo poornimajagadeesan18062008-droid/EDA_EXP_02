@@ -1,19 +1,19 @@
-#### **Netflix Shows & Movies**
+# **Netflix Shows & Movies**
 
-### **Aim**:
+## **Aim**:
 
 To analyze Netflix dataset and compare movies vs TV shows, top producing countries, and release year trends.
 
-### **Procedure / Algorithm**
+## **Procedure / Algorithm**
 
-  ## 1)Load dataset (netflix_titles.csv).
-  ## 2)Count movies vs TV shows.
-  ## 3)Group by country → top contributors.
-  ## 4)Create pivot table (release year vs type).
-  ## 5)Visualize with bar & line charts.
-### Name: Poornima J
-### Reg No: 212225040303
-### **Program**:
+  ### 1)Load dataset (netflix_titles.csv).
+  ### 2)Count movies vs TV shows.
+  ### 3)Group by country → top contributors.
+  ### 4)Create pivot table (release year vs type).
+  ### 5)Visualize with bar & line charts.
+## Name: Poornima J
+## Reg No: 212225040303
+## **Program**:
 
 ```
 
@@ -81,8 +81,8 @@ print("Newest:", df.loc[df['release_year'].idxmax()])
 Q5. Sorting and Ranking
 
 
-print(df.sort_values('release_year'))
-print(df.sort_values('release_year', ascending=False))
+df.sort_values('release_year')
+df.sort_values('release_year', ascending=False)
 print(df.nlargest(10, 'release_year')[['title', 'release_year']])
 print(df.nsmallest(10, 'release_year')[['title', 'release_year']])
 
@@ -214,9 +214,66 @@ print(year_pivot)
 print(rating_analysis.unstack(fill_value=0))
 ```
 
+## **Ouptut**:
+1. <img width="473" height="389" alt="image" src="https://github.com/user-attachments/assets/6f0b53e0-a4da-4826-9a53-f6bd04db29dc" />
+
+2.<img width="133" height="198" alt="image" src="https://github.com/user-attachments/assets/98da0662-61e4-4ca8-a9c7-e3931dfb775e" />
+
+3.<img width="476" height="439" alt="image" src="https://github.com/user-attachments/assets/286465e5-f8e2-45b9-808d-780d14e691e4" />
+
+4.<img width="358" height="373" alt="image" src="https://github.com/user-attachments/assets/ee5e5318-f843-488a-85b1-85b33aa496a5" />
+
+5.<img width="374" height="200" alt="image" src="https://github.com/user-attachments/assets/49b39987-0cee-4ea2-9e29-2985761d37b7" />
+
+6. <img width="179" height="56" alt="image" src="https://github.com/user-attachments/assets/dc36bcf9-3994-4d2b-b3dd-5a9e55dbf53a" />
+
+7.<img width="301" height="207" alt="image" src="https://github.com/user-attachments/assets/3fb5ff70-a8fb-4ef7-a7cf-6bda44a799c3" />
+
+8.<img width="331" height="166" alt="image" src="https://github.com/user-attachments/assets/aa858249-6dee-42a5-98e7-9a5fe19ac337" />
+
+9.<img width="266" height="149" alt="image" src="https://github.com/user-attachments/assets/a240ebf8-d751-45de-91ff-4ab7a62dbf2a" />
+
+10. <img width="261" height="271" alt="image" src="https://github.com/user-attachments/assets/5a9344cf-264f-4018-b145-ec097cd0888c" />
+
+11. <img width="143" height="409" alt="image" src="https://github.com/user-attachments/assets/bdfda3f3-2e02-4ef2-acc8-4b6ba5feee58" />
+
+12. <img width="404" height="425" alt="image" src="https://github.com/user-attachments/assets/d35e12e1-05f5-46d1-83e1-0976c8fa91a9" />
 
 
 
-**Ouptut**
-**Result**
-Helps Netflix in content planning & investments.
+
+## **Result**
+ Thus, the analyzation of Netflix dataset and compare movies vs TV shows, top producing countries, and release year trends is executed successfully.
+
+
+
+
+1. <img width="473" height="389" alt="image" src="https://github.com/user-attachments/assets/6f0b53e0-a4da-4826-9a53-f6bd04db29dc" />
+
+2.<img width="133" height="198" alt="image" src="https://github.com/user-attachments/assets/98da0662-61e4-4ca8-a9c7-e3931dfb775e" />
+
+3.<img width="476" height="439" alt="image" src="https://github.com/user-attachments/assets/286465e5-f8e2-45b9-808d-780d14e691e4" />
+
+4.<img width="358" height="373" alt="image" src="https://github.com/user-attachments/assets/ee5e5318-f843-488a-85b1-85b33aa496a5" />
+
+5.<img width="374" height="200" alt="image" src="https://github.com/user-attachments/assets/49b39987-0cee-4ea2-9e29-2985761d37b7" />
+
+6. <img width="179" height="56" alt="image" src="https://github.com/user-attachments/assets/dc36bcf9-3994-4d2b-b3dd-5a9e55dbf53a" />
+
+7.<img width="301" height="207" alt="image" src="https://github.com/user-attachments/assets/3fb5ff70-a8fb-4ef7-a7cf-6bda44a799c3" />
+
+8.<img width="331" height="166" alt="image" src="https://github.com/user-attachments/assets/aa858249-6dee-42a5-98e7-9a5fe19ac337" />
+
+9.<img width="266" height="149" alt="image" src="https://github.com/user-attachments/assets/a240ebf8-d751-45de-91ff-4ab7a62dbf2a" />
+
+10. <img width="261" height="271" alt="image" src="https://github.com/user-attachments/assets/5a9344cf-264f-4018-b145-ec097cd0888c" />
+
+11. <img width="143" height="409" alt="image" src="https://github.com/user-attachments/assets/bdfda3f3-2e02-4ef2-acc8-4b6ba5feee58" />
+
+12. <img width="404" height="425" alt="image" src="https://github.com/user-attachments/assets/d35e12e1-05f5-46d1-83e1-0976c8fa91a9" />
+
+
+
+
+## **Result**
+ Thus, the analyzation of Netflix dataset and compare movies vs TV shows, top producing countries, and release year trends is executed successfully.
